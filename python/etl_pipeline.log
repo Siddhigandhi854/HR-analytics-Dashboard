@@ -1,0 +1,24 @@
+2026-07-10 23:03:15,389 [INFO] (data_cleaning.py:224) - =========================================
+2026-07-10 23:03:15,390 [INFO] (data_cleaning.py:225) - Starting HR Analytics ETL Pipeline
+2026-07-10 23:03:15,390 [INFO] (data_cleaning.py:226) - =========================================
+2026-07-10 23:03:15,390 [INFO] (data_cleaning.py:63) - Raw dataset not found locally. Initiating download from URL: https://raw.githubusercontent.com/pplonski/datasets-for-start/refs/heads/master/employee_attrition/HR-Employee-Attrition-All.csv
+2026-07-10 23:03:17,307 [INFO] (data_cleaning.py:72) - Dataset successfully downloaded and saved to: C:\Users\siddh\OneDrive\Desktop\HR Analytics Dashboard (Power BI)\dataset\WA_Fn-UseC_-HR-Employee-Attrition.csv
+2026-07-10 23:03:17,314 [INFO] (data_cleaning.py:85) - Loading raw data from: C:\Users\siddh\OneDrive\Desktop\HR Analytics Dashboard (Power BI)\dataset\WA_Fn-UseC_-HR-Employee-Attrition.csv
+2026-07-10 23:03:17,431 [INFO] (data_cleaning.py:88) - Data loaded successfully. Shape: (1470, 35)
+2026-07-10 23:03:17,431 [INFO] (data_cleaning.py:99) - Validating dataset columns against required schema...
+2026-07-10 23:03:17,431 [INFO] (data_cleaning.py:106) - Schema validation successful. All required fields are present.
+2026-07-10 23:03:17,431 [INFO] (data_cleaning.py:113) - Starting data cleaning process...
+2026-07-10 23:03:17,438 [INFO] (data_cleaning.py:123) - No duplicate employee records detected.
+2026-07-10 23:03:17,451 [INFO] (data_cleaning.py:141) - Zero null values detected across all key dimensions.
+2026-07-10 23:03:17,451 [INFO] (data_cleaning.py:144) - Performing explicit datatype conversions...
+2026-07-10 23:03:17,455 [INFO] (data_cleaning.py:158) - Beginning feature engineering...
+2026-07-10 23:03:17,460 [INFO] (data_cleaning.py:163) - Created 'AttritionFlag' (Binary 1/0).
+2026-07-10 23:03:17,462 [INFO] (data_cleaning.py:173) - Created 'AgeGroup' bins.
+2026-07-10 23:03:17,464 [INFO] (data_cleaning.py:182) - Created 'ExperienceGroup' bins.
+2026-07-10 23:03:17,467 [INFO] (data_cleaning.py:190) - Created 'SalaryBand' segments.
+2026-07-10 23:03:17,475 [INFO] (data_cleaning.py:202) - Mapped categorical levels to descriptive label columns.
+2026-07-10 23:03:17,475 [INFO] (data_cleaning.py:210) - Saving final cleaned dataset to: C:\Users\siddh\OneDrive\Desktop\HR Analytics Dashboard (Power BI)\dataset\cleaned_hr_data.csv
+2026-07-10 23:03:17,512 [INFO] (data_cleaning.py:214) - Cleaned dataset saved successfully. ETL execution complete.
+2026-07-10 23:03:17,512 [INFO] (data_cleaning.py:247) - =========================================
+2026-07-10 23:03:17,512 [INFO] (data_cleaning.py:248) - ETL PIPELINE EXECUTED SUCCESSFULLY
+2026-07-10 23:03:17,512 [INFO] (data_cleaning.py:249) - =========================================

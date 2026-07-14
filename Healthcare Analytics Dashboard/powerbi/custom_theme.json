@@ -1,0 +1,61 @@
+{
+  "name": "Clinical Analytics Premium Theme",
+  "dataColors": [
+    "#0B3C5D",
+    "#328CC1",
+    "#98D7C2",
+    "#FF6B6B",
+    "#D9B310",
+    "#8E44AD",
+    "#34495E",
+    "#E67E22"
+  ],
+  "background": "#F4F6F9",
+  "foreground": "#0B3C5D",
+  "tableAccent": "#328CC1",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#FFFFFF" } },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#E1E6EB" } },
+            "thickness": 1
+          }
+        ],
+        "visualTooltip": [
+          {
+            "titleFontColor": { "solid": { "color": "#FFFFFF" } },
+            "valueFontColor": { "solid": { "color": "#E1E6EB" } },
+            "background": { "solid": { "color": "#0B3C5D" } }
+          }
+        ]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [
+          {
+            "color": { "solid": { "color": "#0B3C5D" } },
+            "fontSize": 24,
+            "fontFamily": "Segoe UI Semibold"
+          }
+        ],
+        "categoryLabels": [
+          {
+            "color": { "solid": { "color": "#7F8C8D" } },
+            "fontSize": 11,
+            "fontFamily": "Segoe UI"
+          }
+        ]
+      }
+    }
+  }
+}
